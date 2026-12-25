@@ -1,15 +1,15 @@
 # Scoop bucket for Lightswitch
 
 This bucket has the [Scoop](https://scoop.sh) manifest for
-[Lightswitch](https://github.com/DataToolsForAll/lightswitch), a free, open-source (GPL-3.0-or-later)
-Windows tray program from [Data Tools for All](https://datatoolsforall.com). It puts an HDR switch, a
+[Lightswitch](https://github.com/OverbuiltWorks/lightswitch), a free, open-source (GPL-3.0-or-later)
+Windows tray program from [Overbuilt Works](https://overbuiltworks.com). It puts an HDR switch, a
 brightness slider for every display, a Night light switch and your PC's RGB lighting in one tray flyout.
 It needs 64-bit Windows 10 (version 1803 or newer) or Windows 11. It is a beta.
 
 ## Install
 
 ```powershell
-scoop bucket add datatoolsforall https://github.com/DataToolsForAll/scoop-bucket
+scoop bucket add overbuiltworks https://github.com/OverbuiltWorks/scoop-bucket
 scoop install lightswitch
 ```
 
@@ -19,7 +19,7 @@ is on your PATH as `lsw`, for example `lsw hdr toggle`.
 ## What you get
 
 Scoop installs the portable zip from the project's
-[Releases page](https://github.com/DataToolsForAll/lightswitch/releases), checked against the SHA-256
+[Releases page](https://github.com/OverbuiltWorks/lightswitch/releases), checked against the SHA-256
 in the manifest. It is the same program as the installer's, with these differences:
 
 - No sensor helper (`lsw-sensors.exe`) and no scheduled task. The menu item **Memory temperatures and
@@ -43,14 +43,14 @@ above.
 ## The build is not code-signed
 
 Lightswitch has no code-signing certificate yet. The project's
-[Unsigned builds](https://github.com/DataToolsForAll/lightswitch/blob/main/docs/UNSIGNED-BUILDS.md) page
+[Unsigned builds](https://github.com/OverbuiltWorks/lightswitch/blob/main/docs/UNSIGNED-BUILDS.md) page
 says what that means and how to check a download.
 
 ## Problems
 
-- Something wrong with the program: [Lightswitch issues](https://github.com/DataToolsForAll/lightswitch/issues).
+- Something wrong with the program: [Lightswitch issues](https://github.com/OverbuiltWorks/lightswitch/issues).
 - Something wrong with this manifest (a failed install, a hash error, a wrong version): open an issue
-  here, or write to support@datatoolsforall.com.
+  here, or write to support@overbuiltworks.com.
 
 The manifests in this bucket are released under the Unlicense (see `LICENSE`). Lightswitch itself is
 GPL-3.0-or-later.
